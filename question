@@ -1,0 +1,9 @@
+Example 2
+Input: p = [1,2], q = [1,null,2]
+Output: false
+Example 3
+Input: p = [1,2,1], q = [1,1,2]
+Output: false
+Constraints
+The number of nodes in each tree is between 0 and 100.
+-10⁴ ≤ Node.val ≤ 10⁴
